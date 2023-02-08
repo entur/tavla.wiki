@@ -1,7 +1,7 @@
 # Emulator
 
 Firebase emulators require Java
-To emulate Firebase functions, do `npm install` and `npm run build` in `/functions` to convert TypeScript to JavaScript
+To emulate Firebase functions, do `npm install` and `npm run build` in `/functions`
 
 `firebase emulators:start` starts the emulators
 `npm run local` configures the frontend to use emulators and starts local development server
