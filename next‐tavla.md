@@ -66,8 +66,10 @@ For å muliggjøre at tavla kan vises på eldre skjermer må den bygges på ny t
 
 ## Visning 
 
+For å skalere ned produktet har vi gjort visse prioriteringer slik at brukerene kan fortest mulig få verdi basert på brukerinnsikten vi gjorde. Dermed er visningssiden pr. nå skalerbar for en Tile (holdeplass) på en 46,55 eller 75 tommer skjerm (1920x1080), horisontalt og vertikalt. 
+
 ### Versjon
-For at løsningen skal være kompatible på eldre skjermer er det valgt å bruke teknologi som fungere på chrome versjoner eldre enn 47. 
+For at løsningen skal være kompatible på eldre skjermer er det valgt å bruke teknologi som fungere på chrome versjoner eldre enn 47. Dermed skal tavla være mulig å vise på Tizen skjermer og brukes i iframe. 
 
 
 ## Opprettelse 
