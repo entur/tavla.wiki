@@ -72,3 +72,4 @@ For at løsningen skal være kompatible på eldre skjermer er det valgt å bruke
 
 ## Opprettelse 
 
+# Veien videre
