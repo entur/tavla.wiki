@@ -60,7 +60,7 @@ For å muliggjøre at tavla kan vises på eldre skjermer må den bygges på ny t
 * Innholdet er lesbart for alle reisende (tydelig nok og stor nok skrift)
 * Responsiv visning - innholdet skalerer godt på ulike størrelser og formater
 
-**All denne brukerinnsikten er også visuelt presentert her:** https://www.figma.com/file/9TEVX8gQeI8Dvk2lF0phB3/Presentasjon-og-argumentasjon?type=design&node-id=0%3A1&mode=design&t=Y7ay20aA5KCvJfpb-1
+**All denne brukerinnsikten er også presentert her:** https://www.figma.com/file/9TEVX8gQeI8Dvk2lF0phB3/Presentasjon-og-argumentasjon?type=design&node-id=0%3A1&mode=design&t=Y7ay20aA5KCvJfpb-1
 
 # Tekniske valg i løsningen
 
