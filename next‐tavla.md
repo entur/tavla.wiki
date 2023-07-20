@@ -9,10 +9,10 @@ Brukergruppen next-tavla initialt retter seg mot er kollektivselskaper fra fylke
 
 ## Datainnsamling gjort så langt i next-tavla: 
 Brukerintervjuer: 
-*Fram (Møre og Romsdal fylkeskommune) 
-*AtB (Trondheim fylkeskommune)
-*Innlandstrafikk (Innlandet fylkeskommune) 
-*Chili Group (reklamebyrå) 
+* Fram (Møre og Romsdal fylkeskommune) 
+* AtB (Trondheim fylkeskommune)
+* Innlandstrafikk (Innlandet fylkeskommune) 
+* Chili Group (reklamebyrå) 
 
 Geriljatesting: miniintervju av reisende på Oslo S og observasjoner. 
 
@@ -62,5 +62,13 @@ For å muliggjøre at tavla kan vises på eldre skjermer må den bygges på ny t
 
 **All denne brukerinnsikten er også visuelt presentert her:** https://www.figma.com/file/9TEVX8gQeI8Dvk2lF0phB3/Presentasjon-og-argumentasjon?type=design&node-id=0%3A1&mode=design&t=Y7ay20aA5KCvJfpb-1
 
- 
+# Tekniske valg i løsningen
+
+## Visning 
+
+### Versjon
+For at løsningen skal være kompatible på eldre skjermer er det valgt å bruke teknologi som fungere på chrome versjoner eldre enn 47. 
+
+
+## Opprettelse 
 
