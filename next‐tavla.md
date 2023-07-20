@@ -71,6 +71,9 @@ For å skalere ned produktet har vi gjort visse prioriteringer slik at brukerene
 ### Versjon
 For at løsningen skal være kompatible på eldre skjermer er det valgt å bruke teknologi som fungere på chrome versjoner eldre enn 47. Dermed skal tavla være mulig å vise på Tizen skjermer og brukes i iframe. 
 
+### Fargevalg 
+Fargene som er valgt på visningssiden kommer fra designsystemet til entur. Det er også mulig å utvide med tredjepartsfarger så lenge aktørene melder inn sine egne farger, men her kan det også bli et problem universell utforming med tanke på kontrasten. 
+
 
 ## Opprettelse 
 
