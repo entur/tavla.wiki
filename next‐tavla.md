@@ -73,7 +73,7 @@ For at løsningen skal være kompatible på eldre skjermer er det valgt å bruke
 ### Fargevalg 
 Fargene som er valgt på visningssiden kommer fra designsystemet til entur. Det er også mulig å utvide med tredjepartsfarger så lenge aktørene melder inn sine egne farger, men her kan det også bli et problem universell utforming med tanke på kontrasten. 
 
-### datalagring
+### Datalagring
 Siden det er visse kolonner i tavlen som skal kunne slås av og på har vi valgt å lagre kolonnene med boolean verdier om de er av eller på. Vi konkluderte med at siden det skal være et sett med default kolonner som alltid er på er det ikke nødvendig å lagre all denne dataen og har dermed heller valgt og lagre det som enten blir slått av eller på. 
 
 
