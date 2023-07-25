@@ -5,7 +5,7 @@
 
 * Reisende: De som reiser og leser avgangstavler. De reisende bruker kun visningssiden av produktet. 
 
-Brukergruppen next-tavla initialt retter seg mot er kollektivselskaper fra fylkeskommunen. Dette fordi tavla produktet som allerede eksisterer har vist seg å være spesifikt vanskelig for disse brukerne.
+Brukergruppen next-tavla initialt retter seg mot er kollektivselskaper fra fylkeskommunen. Dette er fordi tavla produktet som allerede eksisterer har vist seg å være spesifikt vanskelig for disse brukerne.
 
 ## Datainnsamling gjort så langt i next-tavla: 
 Brukerintervjuer: 
