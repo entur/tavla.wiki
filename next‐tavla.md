@@ -73,13 +73,14 @@ Fokus på flyt i det å opprette/redigere og se en avgangstavle.
 * Fokus på skalering og lesbarhet med en tile, 16:9 aspect ratio, på 46 - 75 tommer skjerm
     * Responsiv med flere tiles, men det er ikke gjort hensyn for å garantere lesbarhet
 
-<!-- <img width="910" alt="Screenshot 2023-07-20 at 12 11 04" src="https://github.com/entur/tavla/assets/64434819/686a92e0-609d-4249-875c-b9ac7a8df451">
+ <img width="910" alt="Screenshot 2023-07-20 at 12 11 04" src="https://github.com/entur/tavla/assets/64434819/686a92e0-609d-4249-875c-b9ac7a8df451">
 
+<!--
 ## Endringer som kan gi oss flere brukere av tavla
 
 For å muliggjøre at tavla kan vises på eldre skjermer må den bygges på ny teknologi. Dette ser vi på som det viktigste endringen for at tavla skal få flere brukere og også derfor løsningen bygges opp på nytt.  -->
 
-# Tekniske valg i løsningen
+<!-- # Tekniske valg i løsningen
 
 For å skalere ned produktet har vi gjort visse prioriteringer slik at brukerene kan fortest mulig få verdi basert på brukerinnsikten vi gjorde. Dermed er visningssiden pr. nå skalerbar for en Tile (holdeplass) på en 46, 55 eller 75 tommer skjerm (1920x1080), horisontalt og vertikalt, men vi har også sett et behov for flere holdeplasser på samme skjerm og har derfor prøvd å tilpasse visningen til å skalere for flere holdeplasser. 
 
@@ -90,7 +91,7 @@ For at løsningen skal være kompatible på eldre skjermer er det valgt å bruke
 Fargene som er valgt på visningssiden kommer fra designsystemet til entur. Det er også mulig å utvide med tredjepartsfarger så lenge aktørene melder inn sine egne farger, men her kan det også bli et problem universell utforming med tanke på kontrasten. 
 
 ### Datalagring
-Siden det er visse kolonner i tavlen som skal kunne slås av og på har vi valgt å lagre kolonnene med boolean verdier om de er av eller på. Vi konkluderte med at siden det skal være et sett med default kolonner som alltid er på er det ikke nødvendig å lagre all denne dataen og har dermed heller valgt og lagre det som enten blir slått av eller på. 
+Siden det er visse kolonner i tavlen som skal kunne slås av og på har vi valgt å lagre kolonnene med boolean verdier om de er av eller på. Vi konkluderte med at siden det skal være et sett med default kolonner som alltid er på er det ikke nødvendig å lagre all denne dataen og har dermed heller valgt og lagre det som enten blir slått av eller på.  -->
 
 # Tekniske valg og konvensjoner 
 ### Seksjoner 
@@ -103,17 +104,17 @@ Siden det er visse kolonner i tavlen som skal kunne slås av og på har vi valgt
 Targeter Tizen OS 3.0 med Chrome v47 ([spec](https://developer.samsung.com/smarttv/develop/specifications/web-engine-specifications.html)). Board og Shared delen av prosjektet bør unngå 3rd party dependencies, og utvikles så de fungerer på targeted browser versjon. Board skal ikke avhenge av komponenter fra andre seksjoner enn Shared.
 
 ### Theme
-Prosjektet er lagt opp for å støtte "dark", "light" og "entur" theme på visningssiden, med "dark" som default. Per MVP-en er det ikke mulig å bytte fra dark, ettersom dette dekket behovet til fylkeskommunene. CSS properties til de forskjellige temaene er satt opp. 
+Prosjektet er lagt opp for å støtte "dark", "light" og "entur" theme på visningssiden, med "dark" som default. Per MVP-en er det ikke mulig å bytte fra dark, ettersom dette dekket behovet til fylkeskommunene. CSS properties fra enturs designsystem til de forskjellige temaene er satt opp. 
 ## Administreringsdel (Admin)
 ### Design og UU
 Fargevalg og komponenter hentes hovedsakelig fra entur sitt designsystem. Entur sine rettningslinjer for universell utforming skal følges.
 
-### Avoid hasty abstractions og tight coupling
-Vi vil beholde en modulær og loose coupling for å fasilitere 
+### Avoid hasty abstractions/tight coupling
+Vi vil beholde en modulær approach og loose coupling mellom komponenter for å fasilitere for flere ulike tavle-komponenter. 
 
 ## Datalagring (Firebase)
 ### Begrense datalagring
-Vi baserer oss primært på default innstillinger og kun lagrer overrides så langt det lar seg gjøre. Dette begrenser data i databasen og kan fasilitere brukerspesifiserte templates for tavler i fremtiden.  
+Vi baserer oss primært på default innstillinger på visningssiden og kun lagrer overrides så langt det lar seg gjøre. Dette begrenser data i databasen og kan fasilitere brukerspesifiserte maler for tavler i fremtiden. Endringer i maler kan da implisitt påvirke disse tavlene 
 
 <!-- 
 # Veien videre
